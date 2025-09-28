@@ -130,11 +130,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-
-<p align="center">
-📩 <a href="mailto:virgianofadhil@gmail.com">virgianofadhil@gmail.com</a> 📩
-</p>
-
+#
 
 <div align="center">
   <img src="banner_github_2.png">
