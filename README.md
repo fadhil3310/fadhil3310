@@ -6,8 +6,6 @@
   <strong>Hi, I'm Fadhil 👋👁️</strong>
 </h2>
 
-
-
 <p align="center">
 Just a regular software engineer "wannabe"
 </p>
@@ -29,6 +27,14 @@ Just a regular software engineer "wannabe"
 <p align="center">: under construction :</p>
 <p align="center">: under construction :</p>
 <br>
+
+<div align="center">
+<img src="drive-removable-media-usb (2).png" alt="Alt text" width="64" align="center" style="margin-right: 20px;" />
+<img src="drive-removable-media-usb (2).png" alt="Alt text" width="64" align="center" style="margin-right: 20px;" />
+<img src="drive-removable-media-usb (2).png" alt="Alt text" width="64" align="center" style="margin-right: 20px;" />
+</div>
+
+<br />
 
 <p align="center">
   <a href="https://skillicons.dev">
