@@ -17,9 +17,9 @@ Just a regular software engineer "wannabe"
 <br>
 
 <p align="center">
-  <img src="image_1.jpg" width="250px">
-  <img src="image_2.jpg" width="250px">
-  <img src="image_3.jpg" width="250px">
+  <img src="Screenshot_20261202_024726.png" width="250px">
+  <img src="Screenshot_20261202_025134.png" width="250px">
+  <img src="Screenshot_20261202_025307.png" width="250px">
 </p>
 
 <br>
