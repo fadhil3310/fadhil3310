@@ -18,7 +18,7 @@ Just a regular software engineer wannabe
 
 <p align="center">
   <img src="Screenshot_20261202_024726.png" width="250px">
-  <img src="Screenshot_20261202_025134.png" width="250px">
+  <img src="image_2.jpg" width="250px">
   <img src="Screenshot_20261202_030544.png" width="250px">
 </p>
 
