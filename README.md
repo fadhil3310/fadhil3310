@@ -29,6 +29,12 @@ Just a regular software engineer wannabe
 <br>
 
 <div align="center">
+  Here is a wallpaper if you like (forgot the source):
+</div>
+
+<img src="TV - 1 (1).png" />
+
+<div align="center">
 <img src="drive-removable-media-usb (2).png" alt="Alt text" width="64" align="center" style="margin-right: 20px;" />
 <img src="drive-removable-media-usb (2).png" alt="Alt text" width="64" align="center" style="margin-right: 20px;" />
 <img src="drive-removable-media-usb (2).png" alt="Alt text" width="64" align="center" style="margin-right: 20px;" />
