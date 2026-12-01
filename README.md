@@ -72,6 +72,13 @@ Just a regular software engineer "wannabe"
   </a>
 </p>
 
+<br />
+
+<div align="center">
+<img src="drive-multidisk.png" alt="Alt text" width="64" align="center" style="margin-right: 20px;" />
+<img src="drive-multidisk.png" alt="Alt text" width="64" align="center" style="margin-right: 20px;" />
+<img src="drive-multidisk.png" alt="Alt text" width="64" align="center" style="margin-right: 20px;" />
+</div>
 
 <!--<p align="center">
   <a href="https://skillicons.dev">
