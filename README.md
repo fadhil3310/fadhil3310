@@ -135,3 +135,11 @@ Here are some ideas to get you started:
 <div align="center">
   <img src="banner_github_2.png">
 </div>
+
+<br />
+
+<div align="center">
+<img src="printer (8).png" alt="Alt text" width="64" align="center" style="margin-right: 20px;" />
+Mail: <a href="mailto:hello@akufadhil.my.id">hello@akufadhil.my.id</a>
+</div>
+
